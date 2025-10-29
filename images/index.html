@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Alejandro">
+    <link rel="shortcut icon" href="./logo pinter.webp" alt="logo Pinterest">
+    <title>Practica Pinterest</title>
+   
+</head>
+<body>
+    <header>
+            <button onclick="window.location.href='https://es.pinterest.com/'">
+                <img src="./logo pinter.webp" alt="pagina principal" width="100">
+  
+            </button>
+            <button onclick="window.location.href='https://es.pinterest.com/ideas'">
+                EXPLORA
+            </button>
+            <form action="/buscar" method="get" autocomplete="on">
+                <input type="text" placeholder="busca ideas de">
+                <button type="submit">buscar</button>
+            </form>
+
+            <dialog id="login">
+                <p>inicia sesion</p>
+                <form action=https://es.pinterest.com/ method="get">
+                    <input type="text" id="correo" placeholder="introduce tu correo">
+                    <input type="password" id="contraseña" placeholder="introduce tu contraseña">
+                    <input type="submit" value="enviar">
+                </form>            
+            </dialog>
+            <button id="show" onclick="document.getElementById('login').show()">login</button>
+        <!--  -->
+            <dialog id="singup">
+                <p>registrate!</p>
+                <form action=https://es.pinterest.com/ method="get">
+                    <input type="text" id="correo" placeholder="introduce tu correo">
+                    <input type="password" id="contraseña" placeholder="introduce tu contraseña">
+                    <input type="submit" value="enviar">
+                </form>            
+            </dialog>
+            <button id="show" onclick="document.getElementById('login').show()">singup</button>
+          <!--  -->
+        
+          <label for="categoria">categorias:</label>
+            <select id="categorias" name="categorias" >
+
+                <option value="opcion1"></option>
+                <option value="opcion2">imagenes</option>
+                <option value="opcion3">videos</option>
+            </select>
+<!--  -->
+            <ul>
+                <li>dalmatas</li>
+                <li>bonitos</li>
+                <li>dibujo</li>
+                <li>razas</li>
+                <li>taruajes de perros</li>
+            </ul>
+
+    </header>
+    <body>
+        <ul>
+            <li>
+                <a href="https://es.pinterest.com/pin/230739180898045136/">
+                    <img src="./perro-pug-aislado-sobre-fondo-blanco_2829-11416.jpg" alt="best 323 animals" style="width: 100px;">
+                </a>
+            </li>
+            <li>
+                <a href="https://es.pinterest.com/pin/230739180898045136/">
+                    <img src="./perro-pug-aislado-sobre-fondo-blanco_2829-11416.jpg" alt="best 323 animals" style="width: 100px;">
+                </a>
+            </li>
+            <li>
+                <a href="https://es.pinterest.com/pin/230739180898045136/">
+                    <img src="./perro-pug-aislado-sobre-fondo-blanco_2829-11416.jpg" alt="best 323 animals"  style="width: 100px;">
+                </a>
+            </li>
+            <li>
+                <a href="https://es.pinterest.com/pin/230739180898045136/">
+                    <img src="./perro-pug-aislado-sobre-fondo-blanco_2829-11416.jpg" alt="best 323 animals" style="width: 100px;">
+                </a>
+            </li>
+            <li>
+                <a href="https://es.pinterest.com/pin/230739180898045136/">
+                    <img src="./perro-pug-aislado-sobre-fondo-blanco_2829-11416.jpg" alt="best 323 animals" style="width: 100px;">
+                </a>
+            </li>
+        </ul>
+    </body>
+    
+    <footer>
+        creado por Alejandro Gutiérrez
+        <ul>
+            <li>gutierrelame@gmail.com</li>
+        </ul>
+    </footer>
+
+</body>
+</html>
